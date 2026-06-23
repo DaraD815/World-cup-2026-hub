@@ -1,0 +1,2710 @@
+{
+  "generatedAt": "2026-06-22T14:58:03.986Z",
+  "standings": {
+    "A": [
+      {
+        "name": "Mexico",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
+        "abbr": "MEX",
+        "played": 2,
+        "wins": 2,
+        "draws": 0,
+        "losses": 0,
+        "gf": 3,
+        "ga": 0,
+        "gd": "+3",
+        "pts": 6,
+        "rank": 1
+      },
+      {
+        "name": "South Korea",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/kors.png",
+        "abbr": "KOR",
+        "played": 2,
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "gf": 2,
+        "ga": 2,
+        "gd": "0",
+        "pts": 3,
+        "rank": 2
+      },
+      {
+        "name": "Czechia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png",
+        "abbr": "CZE",
+        "played": 2,
+        "wins": 0,
+        "draws": 1,
+        "losses": 1,
+        "gf": 2,
+        "ga": 3,
+        "gd": "-1",
+        "pts": 1,
+        "rank": 3
+      },
+      {
+        "name": "South Africa",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/rsa.png",
+        "abbr": "RSA",
+        "played": 2,
+        "wins": 0,
+        "draws": 1,
+        "losses": 1,
+        "gf": 1,
+        "ga": 3,
+        "gd": "-2",
+        "pts": 1,
+        "rank": 4
+      }
+    ],
+    "B": [
+      {
+        "name": "Canada",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/can.png",
+        "abbr": "CAN",
+        "played": 2,
+        "wins": 1,
+        "draws": 1,
+        "losses": 0,
+        "gf": 7,
+        "ga": 1,
+        "gd": "+6",
+        "pts": 4,
+        "rank": 1
+      },
+      {
+        "name": "Switzerland",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
+        "abbr": "SUI",
+        "played": 2,
+        "wins": 1,
+        "draws": 1,
+        "losses": 0,
+        "gf": 5,
+        "ga": 2,
+        "gd": "+3",
+        "pts": 4,
+        "rank": 2
+      },
+      {
+        "name": "Bosnia-Herzegovina",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/bih.png",
+        "abbr": "BIH",
+        "played": 2,
+        "wins": 0,
+        "draws": 1,
+        "losses": 1,
+        "gf": 2,
+        "ga": 5,
+        "gd": "-3",
+        "pts": 1,
+        "rank": 3
+      },
+      {
+        "name": "Qatar",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/qat.png",
+        "abbr": "QAT",
+        "played": 2,
+        "wins": 0,
+        "draws": 1,
+        "losses": 1,
+        "gf": 1,
+        "ga": 7,
+        "gd": "-6",
+        "pts": 1,
+        "rank": 4
+      }
+    ],
+    "C": [
+      {
+        "name": "Brazil",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+        "abbr": "BRA",
+        "played": 2,
+        "wins": 1,
+        "draws": 1,
+        "losses": 0,
+        "gf": 4,
+        "ga": 1,
+        "gd": "+3",
+        "pts": 4,
+        "rank": 1
+      },
+      {
+        "name": "Morocco",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/mar.png",
+        "abbr": "MAR",
+        "played": 2,
+        "wins": 1,
+        "draws": 1,
+        "losses": 0,
+        "gf": 2,
+        "ga": 1,
+        "gd": "+1",
+        "pts": 4,
+        "rank": 2
+      },
+      {
+        "name": "Scotland",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
+        "abbr": "SCO",
+        "played": 2,
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "gf": 1,
+        "ga": 1,
+        "gd": "0",
+        "pts": 3,
+        "rank": 3
+      },
+      {
+        "name": "Haiti",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/hai.png",
+        "abbr": "HAI",
+        "played": 2,
+        "wins": 0,
+        "draws": 0,
+        "losses": 2,
+        "gf": 0,
+        "ga": 4,
+        "gd": "-4",
+        "pts": 0,
+        "rank": 4
+      }
+    ],
+    "D": [
+      {
+        "name": "United States",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+        "abbr": "USA",
+        "played": 2,
+        "wins": 2,
+        "draws": 0,
+        "losses": 0,
+        "gf": 6,
+        "ga": 1,
+        "gd": "+5",
+        "pts": 6,
+        "rank": 1
+      },
+      {
+        "name": "Australia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
+        "abbr": "AUS",
+        "played": 2,
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "gf": 2,
+        "ga": 2,
+        "gd": "0",
+        "pts": 3,
+        "rank": 2
+      },
+      {
+        "name": "Paraguay",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/par.png",
+        "abbr": "PAR",
+        "played": 2,
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "gf": 2,
+        "ga": 4,
+        "gd": "-2",
+        "pts": 3,
+        "rank": 3
+      },
+      {
+        "name": "Türkiye",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/tur.png",
+        "abbr": "TUR",
+        "played": 2,
+        "wins": 0,
+        "draws": 0,
+        "losses": 2,
+        "gf": 0,
+        "ga": 3,
+        "gd": "-3",
+        "pts": 0,
+        "rank": 4
+      }
+    ],
+    "E": [
+      {
+        "name": "Germany",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
+        "abbr": "GER",
+        "played": 2,
+        "wins": 2,
+        "draws": 0,
+        "losses": 0,
+        "gf": 9,
+        "ga": 2,
+        "gd": "+7",
+        "pts": 6,
+        "rank": 1
+      },
+      {
+        "name": "Ivory Coast",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/civ.png",
+        "abbr": "CIV",
+        "played": 2,
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "gf": 2,
+        "ga": 2,
+        "gd": "0",
+        "pts": 3,
+        "rank": 2
+      },
+      {
+        "name": "Ecuador",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/ecu.png",
+        "abbr": "ECU",
+        "played": 2,
+        "wins": 0,
+        "draws": 1,
+        "losses": 1,
+        "gf": 0,
+        "ga": 1,
+        "gd": "-1",
+        "pts": 1,
+        "rank": 3
+      },
+      {
+        "name": "Curaçao",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/11678.png",
+        "abbr": "CUW",
+        "played": 2,
+        "wins": 0,
+        "draws": 1,
+        "losses": 1,
+        "gf": 1,
+        "ga": 7,
+        "gd": "-6",
+        "pts": 1,
+        "rank": 4
+      }
+    ],
+    "F": [
+      {
+        "name": "Netherlands",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+        "abbr": "NED",
+        "played": 2,
+        "wins": 1,
+        "draws": 1,
+        "losses": 0,
+        "gf": 7,
+        "ga": 3,
+        "gd": "+4",
+        "pts": 4,
+        "rank": 1
+      },
+      {
+        "name": "Japan",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png",
+        "abbr": "JPN",
+        "played": 2,
+        "wins": 1,
+        "draws": 1,
+        "losses": 0,
+        "gf": 6,
+        "ga": 2,
+        "gd": "+4",
+        "pts": 4,
+        "rank": 2
+      },
+      {
+        "name": "Sweden",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png",
+        "abbr": "SWE",
+        "played": 2,
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "gf": 6,
+        "ga": 6,
+        "gd": "0",
+        "pts": 3,
+        "rank": 3
+      },
+      {
+        "name": "Tunisia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/tun.png",
+        "abbr": "TUN",
+        "played": 2,
+        "wins": 0,
+        "draws": 0,
+        "losses": 2,
+        "gf": 1,
+        "ga": 9,
+        "gd": "-8",
+        "pts": 0,
+        "rank": 4
+      }
+    ],
+    "G": [
+      {
+        "name": "Egypt",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/egy.png",
+        "abbr": "EGY",
+        "played": 2,
+        "wins": 1,
+        "draws": 1,
+        "losses": 0,
+        "gf": 4,
+        "ga": 2,
+        "gd": "+2",
+        "pts": 4,
+        "rank": 1
+      },
+      {
+        "name": "Iran",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/irn.png",
+        "abbr": "IRN",
+        "played": 2,
+        "wins": 0,
+        "draws": 2,
+        "losses": 0,
+        "gf": 2,
+        "ga": 2,
+        "gd": "0",
+        "pts": 2,
+        "rank": 2
+      },
+      {
+        "name": "Belgium",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
+        "abbr": "BEL",
+        "played": 2,
+        "wins": 0,
+        "draws": 2,
+        "losses": 0,
+        "gf": 1,
+        "ga": 1,
+        "gd": "0",
+        "pts": 2,
+        "rank": 3
+      },
+      {
+        "name": "New Zealand",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/nzl.png",
+        "abbr": "NZL",
+        "played": 2,
+        "wins": 0,
+        "draws": 1,
+        "losses": 1,
+        "gf": 3,
+        "ga": 5,
+        "gd": "-2",
+        "pts": 1,
+        "rank": 4
+      }
+    ],
+    "H": [
+      {
+        "name": "Spain",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
+        "abbr": "ESP",
+        "played": 2,
+        "wins": 1,
+        "draws": 1,
+        "losses": 0,
+        "gf": 4,
+        "ga": 0,
+        "gd": "+4",
+        "pts": 4,
+        "rank": 1
+      },
+      {
+        "name": "Uruguay",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/uru.png",
+        "abbr": "URU",
+        "played": 2,
+        "wins": 0,
+        "draws": 2,
+        "losses": 0,
+        "gf": 3,
+        "ga": 3,
+        "gd": "0",
+        "pts": 2,
+        "rank": 2
+      },
+      {
+        "name": "Cape Verde",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/cpv.png",
+        "abbr": "CPV",
+        "played": 2,
+        "wins": 0,
+        "draws": 2,
+        "losses": 0,
+        "gf": 2,
+        "ga": 2,
+        "gd": "0",
+        "pts": 2,
+        "rank": 3
+      },
+      {
+        "name": "Saudi Arabia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/ksa.png",
+        "abbr": "KSA",
+        "played": 2,
+        "wins": 0,
+        "draws": 1,
+        "losses": 1,
+        "gf": 1,
+        "ga": 5,
+        "gd": "-4",
+        "pts": 1,
+        "rank": 4
+      }
+    ],
+    "I": [
+      {
+        "name": "Norway",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png",
+        "abbr": "NOR",
+        "played": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "gf": 4,
+        "ga": 1,
+        "gd": "+3",
+        "pts": 3,
+        "rank": 1
+      },
+      {
+        "name": "France",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+        "abbr": "FRA",
+        "played": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "gf": 3,
+        "ga": 1,
+        "gd": "+2",
+        "pts": 3,
+        "rank": 2
+      },
+      {
+        "name": "Senegal",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/sen.png",
+        "abbr": "SEN",
+        "played": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "gf": 1,
+        "ga": 3,
+        "gd": "-2",
+        "pts": 0,
+        "rank": 3
+      },
+      {
+        "name": "Iraq",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/irq.png",
+        "abbr": "IRQ",
+        "played": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "gf": 1,
+        "ga": 4,
+        "gd": "-3",
+        "pts": 0,
+        "rank": 4
+      }
+    ],
+    "J": [
+      {
+        "name": "Argentina",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+        "abbr": "ARG",
+        "played": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "gf": 3,
+        "ga": 0,
+        "gd": "+3",
+        "pts": 3,
+        "rank": 1
+      },
+      {
+        "name": "Austria",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png",
+        "abbr": "AUT",
+        "played": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "gf": 3,
+        "ga": 1,
+        "gd": "+2",
+        "pts": 3,
+        "rank": 2
+      },
+      {
+        "name": "Jordan",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/jor.png",
+        "abbr": "JOR",
+        "played": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "gf": 1,
+        "ga": 3,
+        "gd": "-2",
+        "pts": 0,
+        "rank": 3
+      },
+      {
+        "name": "Algeria",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/alg.png",
+        "abbr": "ALG",
+        "played": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "gf": 0,
+        "ga": 3,
+        "gd": "-3",
+        "pts": 0,
+        "rank": 4
+      }
+    ],
+    "K": [
+      {
+        "name": "Colombia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/col.png",
+        "abbr": "COL",
+        "played": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "gf": 3,
+        "ga": 1,
+        "gd": "+2",
+        "pts": 3,
+        "rank": 1
+      },
+      {
+        "name": "Congo DR",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/rdc.png",
+        "abbr": "COD",
+        "played": 1,
+        "wins": 0,
+        "draws": 1,
+        "losses": 0,
+        "gf": 1,
+        "ga": 1,
+        "gd": "0",
+        "pts": 1,
+        "rank": 2
+      },
+      {
+        "name": "Portugal",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
+        "abbr": "POR",
+        "played": 1,
+        "wins": 0,
+        "draws": 1,
+        "losses": 0,
+        "gf": 1,
+        "ga": 1,
+        "gd": "0",
+        "pts": 1,
+        "rank": 3
+      },
+      {
+        "name": "Uzbekistan",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/uzb.png",
+        "abbr": "UZB",
+        "played": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "gf": 1,
+        "ga": 3,
+        "gd": "-2",
+        "pts": 0,
+        "rank": 4
+      }
+    ],
+    "L": [
+      {
+        "name": "England",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+        "abbr": "ENG",
+        "played": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "gf": 4,
+        "ga": 2,
+        "gd": "+2",
+        "pts": 3,
+        "rank": 1
+      },
+      {
+        "name": "Ghana",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/gha.png",
+        "abbr": "GHA",
+        "played": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "gf": 1,
+        "ga": 0,
+        "gd": "+1",
+        "pts": 3,
+        "rank": 2
+      },
+      {
+        "name": "Panama",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/pan.png",
+        "abbr": "PAN",
+        "played": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "gf": 0,
+        "ga": 1,
+        "gd": "-1",
+        "pts": 0,
+        "rank": 3
+      },
+      {
+        "name": "Croatia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png",
+        "abbr": "CRO",
+        "played": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "gf": 2,
+        "ga": 4,
+        "gd": "-2",
+        "pts": 0,
+        "rank": 4
+      }
+    ]
+  },
+  "matches": [
+    {
+      "id": "760415",
+      "date": "2026-06-11T19:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Mexico",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
+        "score": "2"
+      },
+      "away": {
+        "name": "South Africa",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/rsa.png",
+        "score": "0"
+      },
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "760414",
+      "date": "2026-06-12T02:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "South Korea",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/kors.png",
+        "score": "2"
+      },
+      "away": {
+        "name": "Czechia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png",
+        "score": "1"
+      },
+      "venue": "Estadio Akron"
+    },
+    {
+      "id": "760416",
+      "date": "2026-06-12T19:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Canada",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/can.png",
+        "score": "1"
+      },
+      "away": {
+        "name": "Bosnia-Herzegovina",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/bih.png",
+        "score": "1"
+      },
+      "venue": "BMO Field"
+    },
+    {
+      "id": "760417",
+      "date": "2026-06-13T01:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "United States",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+        "score": "4"
+      },
+      "away": {
+        "name": "Paraguay",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/par.png",
+        "score": "1"
+      },
+      "venue": "SoFi Stadium"
+    },
+    {
+      "id": "760420",
+      "date": "2026-06-13T19:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Qatar",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/qat.png",
+        "score": "1"
+      },
+      "away": {
+        "name": "Switzerland",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
+        "score": "1"
+      },
+      "venue": "Levi's Stadium"
+    },
+    {
+      "id": "760419",
+      "date": "2026-06-13T22:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Brazil",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+        "score": "1"
+      },
+      "away": {
+        "name": "Morocco",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/mar.png",
+        "score": "1"
+      },
+      "venue": "MetLife Stadium"
+    },
+    {
+      "id": "760418",
+      "date": "2026-06-14T01:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Haiti",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/hai.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Scotland",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
+        "score": "1"
+      },
+      "venue": "Gillette Stadium"
+    },
+    {
+      "id": "760421",
+      "date": "2026-06-14T04:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Australia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
+        "score": "2"
+      },
+      "away": {
+        "name": "Türkiye",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/tur.png",
+        "score": "0"
+      },
+      "venue": "BC Place"
+    },
+    {
+      "id": "760422",
+      "date": "2026-06-14T17:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Germany",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
+        "score": "7"
+      },
+      "away": {
+        "name": "Curaçao",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/11678.png",
+        "score": "1"
+      },
+      "venue": "NRG Stadium"
+    },
+    {
+      "id": "760425",
+      "date": "2026-06-14T20:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Netherlands",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+        "score": "2"
+      },
+      "away": {
+        "name": "Japan",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png",
+        "score": "2"
+      },
+      "venue": "AT&T Stadium"
+    },
+    {
+      "id": "760423",
+      "date": "2026-06-14T23:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Ivory Coast",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/civ.png",
+        "score": "1"
+      },
+      "away": {
+        "name": "Ecuador",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/ecu.png",
+        "score": "0"
+      },
+      "venue": "Lincoln Financial Field"
+    },
+    {
+      "id": "760424",
+      "date": "2026-06-15T02:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Sweden",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png",
+        "score": "5"
+      },
+      "away": {
+        "name": "Tunisia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/tun.png",
+        "score": "1"
+      },
+      "venue": "Estadio BBVA"
+    },
+    {
+      "id": "760428",
+      "date": "2026-06-15T16:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Spain",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Cape Verde",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/cpv.png",
+        "score": "0"
+      },
+      "venue": "Mercedes-Benz Stadium"
+    },
+    {
+      "id": "760426",
+      "date": "2026-06-15T19:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Belgium",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
+        "score": "1"
+      },
+      "away": {
+        "name": "Egypt",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/egy.png",
+        "score": "1"
+      },
+      "venue": "Lumen Field"
+    },
+    {
+      "id": "760429",
+      "date": "2026-06-15T22:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Saudi Arabia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/ksa.png",
+        "score": "1"
+      },
+      "away": {
+        "name": "Uruguay",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/uru.png",
+        "score": "1"
+      },
+      "venue": "Hard Rock Stadium"
+    },
+    {
+      "id": "760427",
+      "date": "2026-06-16T01:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Iran",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/irn.png",
+        "score": "2"
+      },
+      "away": {
+        "name": "New Zealand",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/nzl.png",
+        "score": "2"
+      },
+      "venue": "SoFi Stadium"
+    },
+    {
+      "id": "760432",
+      "date": "2026-06-16T19:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "France",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+        "score": "3"
+      },
+      "away": {
+        "name": "Senegal",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/sen.png",
+        "score": "1"
+      },
+      "venue": "MetLife Stadium"
+    },
+    {
+      "id": "760430",
+      "date": "2026-06-16T22:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Iraq",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/irq.png",
+        "score": "1"
+      },
+      "away": {
+        "name": "Norway",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png",
+        "score": "4"
+      },
+      "venue": "Gillette Stadium"
+    },
+    {
+      "id": "760433",
+      "date": "2026-06-17T01:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Argentina",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+        "score": "3"
+      },
+      "away": {
+        "name": "Algeria",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/alg.png",
+        "score": "0"
+      },
+      "venue": "GEHA Field at Arrowhead Stadium"
+    },
+    {
+      "id": "760431",
+      "date": "2026-06-17T04:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Austria",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png",
+        "score": "3"
+      },
+      "away": {
+        "name": "Jordan",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/jor.png",
+        "score": "1"
+      },
+      "venue": "Levi's Stadium"
+    },
+    {
+      "id": "760435",
+      "date": "2026-06-17T17:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Portugal",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
+        "score": "1"
+      },
+      "away": {
+        "name": "Congo DR",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/rdc.png",
+        "score": "1"
+      },
+      "venue": "NRG Stadium"
+    },
+    {
+      "id": "760437",
+      "date": "2026-06-17T20:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "England",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+        "score": "4"
+      },
+      "away": {
+        "name": "Croatia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png",
+        "score": "2"
+      },
+      "venue": "AT&T Stadium"
+    },
+    {
+      "id": "760434",
+      "date": "2026-06-17T23:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Ghana",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/gha.png",
+        "score": "1"
+      },
+      "away": {
+        "name": "Panama",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/pan.png",
+        "score": "0"
+      },
+      "venue": "BMO Field"
+    },
+    {
+      "id": "760436",
+      "date": "2026-06-18T02:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Uzbekistan",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/uzb.png",
+        "score": "1"
+      },
+      "away": {
+        "name": "Colombia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/col.png",
+        "score": "3"
+      },
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "760438",
+      "date": "2026-06-18T16:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Czechia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png",
+        "score": "1"
+      },
+      "away": {
+        "name": "South Africa",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/rsa.png",
+        "score": "1"
+      },
+      "venue": "Mercedes-Benz Stadium"
+    },
+    {
+      "id": "760439",
+      "date": "2026-06-18T19:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Switzerland",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
+        "score": "4"
+      },
+      "away": {
+        "name": "Bosnia-Herzegovina",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/bih.png",
+        "score": "1"
+      },
+      "venue": "SoFi Stadium"
+    },
+    {
+      "id": "760440",
+      "date": "2026-06-18T22:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Canada",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/can.png",
+        "score": "6"
+      },
+      "away": {
+        "name": "Qatar",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/qat.png",
+        "score": "0"
+      },
+      "venue": "BC Place"
+    },
+    {
+      "id": "760441",
+      "date": "2026-06-19T01:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Mexico",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
+        "score": "1"
+      },
+      "away": {
+        "name": "South Korea",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/kors.png",
+        "score": "0"
+      },
+      "venue": "Estadio Akron"
+    },
+    {
+      "id": "760442",
+      "date": "2026-06-19T19:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "United States",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+        "score": "2"
+      },
+      "away": {
+        "name": "Australia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
+        "score": "0"
+      },
+      "venue": "Lumen Field"
+    },
+    {
+      "id": "760445",
+      "date": "2026-06-19T22:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Scotland",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Morocco",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/mar.png",
+        "score": "1"
+      },
+      "venue": "Gillette Stadium"
+    },
+    {
+      "id": "760444",
+      "date": "2026-06-20T00:30Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Brazil",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+        "score": "3"
+      },
+      "away": {
+        "name": "Haiti",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/hai.png",
+        "score": "0"
+      },
+      "venue": "Lincoln Financial Field"
+    },
+    {
+      "id": "760443",
+      "date": "2026-06-20T03:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Türkiye",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/tur.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Paraguay",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/par.png",
+        "score": "1"
+      },
+      "venue": "Levi's Stadium"
+    },
+    {
+      "id": "760447",
+      "date": "2026-06-20T17:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Netherlands",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+        "score": "5"
+      },
+      "away": {
+        "name": "Sweden",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png",
+        "score": "1"
+      },
+      "venue": "NRG Stadium"
+    },
+    {
+      "id": "760448",
+      "date": "2026-06-20T20:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Germany",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
+        "score": "2"
+      },
+      "away": {
+        "name": "Ivory Coast",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/civ.png",
+        "score": "1"
+      },
+      "venue": "BMO Field"
+    },
+    {
+      "id": "760446",
+      "date": "2026-06-21T00:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Ecuador",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/ecu.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Curaçao",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/11678.png",
+        "score": "0"
+      },
+      "venue": "GEHA Field at Arrowhead Stadium"
+    },
+    {
+      "id": "760449",
+      "date": "2026-06-21T04:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Tunisia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/tun.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Japan",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png",
+        "score": "4"
+      },
+      "venue": "Estadio BBVA"
+    },
+    {
+      "id": "760453",
+      "date": "2026-06-21T16:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Spain",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
+        "score": "4"
+      },
+      "away": {
+        "name": "Saudi Arabia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/ksa.png",
+        "score": "0"
+      },
+      "venue": "Mercedes-Benz Stadium"
+    },
+    {
+      "id": "760451",
+      "date": "2026-06-21T19:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Belgium",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Iran",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/irn.png",
+        "score": "0"
+      },
+      "venue": "SoFi Stadium"
+    },
+    {
+      "id": "760450",
+      "date": "2026-06-21T22:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "Uruguay",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/uru.png",
+        "score": "2"
+      },
+      "away": {
+        "name": "Cape Verde",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/cpv.png",
+        "score": "2"
+      },
+      "venue": "Hard Rock Stadium"
+    },
+    {
+      "id": "760452",
+      "date": "2026-06-22T01:00Z",
+      "group": "",
+      "state": "post",
+      "completed": true,
+      "statusText": "FT",
+      "home": {
+        "name": "New Zealand",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/nzl.png",
+        "score": "1"
+      },
+      "away": {
+        "name": "Egypt",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/egy.png",
+        "score": "3"
+      },
+      "venue": "BC Place"
+    },
+    {
+      "id": "760456",
+      "date": "2026-06-22T17:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Argentina",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Austria",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png",
+        "score": "0"
+      },
+      "venue": "AT&T Stadium"
+    },
+    {
+      "id": "760457",
+      "date": "2026-06-22T21:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "France",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Iraq",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/irq.png",
+        "score": "0"
+      },
+      "venue": "Lincoln Financial Field"
+    },
+    {
+      "id": "760454",
+      "date": "2026-06-23T00:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Norway",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Senegal",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/sen.png",
+        "score": "0"
+      },
+      "venue": "MetLife Stadium"
+    },
+    {
+      "id": "760455",
+      "date": "2026-06-23T03:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Jordan",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/jor.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Algeria",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/alg.png",
+        "score": "0"
+      },
+      "venue": "Levi's Stadium"
+    },
+    {
+      "id": "760461",
+      "date": "2026-06-23T17:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Portugal",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Uzbekistan",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/uzb.png",
+        "score": "0"
+      },
+      "venue": "NRG Stadium"
+    },
+    {
+      "id": "760458",
+      "date": "2026-06-23T20:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "England",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Ghana",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/gha.png",
+        "score": "0"
+      },
+      "venue": "Gillette Stadium"
+    },
+    {
+      "id": "760460",
+      "date": "2026-06-23T23:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Panama",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/pan.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Croatia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png",
+        "score": "0"
+      },
+      "venue": "BMO Field"
+    },
+    {
+      "id": "760459",
+      "date": "2026-06-24T02:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Colombia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/col.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Congo DR",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/rdc.png",
+        "score": "0"
+      },
+      "venue": "Estadio Akron"
+    },
+    {
+      "id": "760462",
+      "date": "2026-06-24T19:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Bosnia-Herzegovina",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/bih.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Qatar",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/qat.png",
+        "score": "0"
+      },
+      "venue": "Lumen Field"
+    },
+    {
+      "id": "760463",
+      "date": "2026-06-24T19:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Switzerland",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Canada",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/can.png",
+        "score": "0"
+      },
+      "venue": "BC Place"
+    },
+    {
+      "id": "760464",
+      "date": "2026-06-24T22:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Morocco",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/mar.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Haiti",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/hai.png",
+        "score": "0"
+      },
+      "venue": "Mercedes-Benz Stadium"
+    },
+    {
+      "id": "760465",
+      "date": "2026-06-24T22:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Scotland",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Brazil",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+        "score": "0"
+      },
+      "venue": "Hard Rock Stadium"
+    },
+    {
+      "id": "760467",
+      "date": "2026-06-25T01:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Czechia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Mexico",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
+        "score": "0"
+      },
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "760466",
+      "date": "2026-06-25T01:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "South Africa",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/rsa.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "South Korea",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/kors.png",
+        "score": "0"
+      },
+      "venue": "Estadio BBVA"
+    },
+    {
+      "id": "760473",
+      "date": "2026-06-25T20:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Curaçao",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/11678.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Ivory Coast",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/civ.png",
+        "score": "0"
+      },
+      "venue": "Lincoln Financial Field"
+    },
+    {
+      "id": "760468",
+      "date": "2026-06-25T20:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Ecuador",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/ecu.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Germany",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
+        "score": "0"
+      },
+      "venue": "MetLife Stadium"
+    },
+    {
+      "id": "760471",
+      "date": "2026-06-25T23:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Japan",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Sweden",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png",
+        "score": "0"
+      },
+      "venue": "AT&T Stadium"
+    },
+    {
+      "id": "760472",
+      "date": "2026-06-25T23:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Tunisia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/tun.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Netherlands",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+        "score": "0"
+      },
+      "venue": "GEHA Field at Arrowhead Stadium"
+    },
+    {
+      "id": "760469",
+      "date": "2026-06-26T02:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Paraguay",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/par.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Australia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
+        "score": "0"
+      },
+      "venue": "Levi's Stadium"
+    },
+    {
+      "id": "760470",
+      "date": "2026-06-26T02:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Türkiye",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/tur.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "United States",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+        "score": "0"
+      },
+      "venue": "SoFi Stadium"
+    },
+    {
+      "id": "760475",
+      "date": "2026-06-26T19:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Norway",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "France",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+        "score": "0"
+      },
+      "venue": "Gillette Stadium"
+    },
+    {
+      "id": "760474",
+      "date": "2026-06-26T19:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Senegal",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/sen.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Iraq",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/irq.png",
+        "score": "0"
+      },
+      "venue": "BMO Field"
+    },
+    {
+      "id": "760478",
+      "date": "2026-06-27T00:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Cape Verde",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/cpv.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Saudi Arabia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/ksa.png",
+        "score": "0"
+      },
+      "venue": "NRG Stadium"
+    },
+    {
+      "id": "760479",
+      "date": "2026-06-27T00:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Uruguay",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/uru.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Spain",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
+        "score": "0"
+      },
+      "venue": "Estadio Akron"
+    },
+    {
+      "id": "760476",
+      "date": "2026-06-27T03:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Egypt",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/egy.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Iran",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/irn.png",
+        "score": "0"
+      },
+      "venue": "Lumen Field"
+    },
+    {
+      "id": "760477",
+      "date": "2026-06-27T03:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "New Zealand",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/nzl.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Belgium",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
+        "score": "0"
+      },
+      "venue": "BC Place"
+    },
+    {
+      "id": "760480",
+      "date": "2026-06-27T21:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Croatia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Ghana",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/gha.png",
+        "score": "0"
+      },
+      "venue": "Lincoln Financial Field"
+    },
+    {
+      "id": "760485",
+      "date": "2026-06-27T21:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Panama",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/pan.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "England",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+        "score": "0"
+      },
+      "venue": "MetLife Stadium"
+    },
+    {
+      "id": "760481",
+      "date": "2026-06-27T23:30Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Colombia",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/col.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Portugal",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
+        "score": "0"
+      },
+      "venue": "Hard Rock Stadium"
+    },
+    {
+      "id": "760482",
+      "date": "2026-06-27T23:30Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Congo DR",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/rdc.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Uzbekistan",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/uzb.png",
+        "score": "0"
+      },
+      "venue": "Mercedes-Benz Stadium"
+    },
+    {
+      "id": "760484",
+      "date": "2026-06-28T02:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Algeria",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/alg.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Austria",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png",
+        "score": "0"
+      },
+      "venue": "GEHA Field at Arrowhead Stadium"
+    },
+    {
+      "id": "760483",
+      "date": "2026-06-28T02:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Jordan",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/jor.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Argentina",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+        "score": "0"
+      },
+      "venue": "AT&T Stadium"
+    },
+    {
+      "id": "760486",
+      "date": "2026-06-28T19:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Group A 2nd Place",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Group B 2nd Place",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "SoFi Stadium"
+    },
+    {
+      "id": "760487",
+      "date": "2026-06-29T17:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Group C Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Group F 2nd Place",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "NRG Stadium"
+    },
+    {
+      "id": "760489",
+      "date": "2026-06-29T20:30Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Germany",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Third Place Group A/B/C/D/F",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "Gillette Stadium"
+    },
+    {
+      "id": "760488",
+      "date": "2026-06-30T01:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Group F Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Group C 2nd Place",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "Estadio BBVA"
+    },
+    {
+      "id": "760490",
+      "date": "2026-06-30T17:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Group E 2nd Place",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Group I 2nd Place",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "AT&T Stadium"
+    },
+    {
+      "id": "760492",
+      "date": "2026-06-30T21:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Group I Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Third Place Group C/D/F/G/H",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "MetLife Stadium"
+    },
+    {
+      "id": "760491",
+      "date": "2026-07-01T01:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Mexico",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Third Place Group C/E/F/H/I",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "760495",
+      "date": "2026-07-01T16:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Group L Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Third Place Group E/H/I/J/K",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "Mercedes-Benz Stadium"
+    },
+    {
+      "id": "760493",
+      "date": "2026-07-01T20:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Group G Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Third Place Group A/E/H/I/J",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "Lumen Field"
+    },
+    {
+      "id": "760494",
+      "date": "2026-07-02T00:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "United States",
+        "crest": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+        "score": "0"
+      },
+      "away": {
+        "name": "Third Place Group B/E/F/I/J",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "Levi's Stadium"
+    },
+    {
+      "id": "760497",
+      "date": "2026-07-02T19:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Group H Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Group J 2nd Place",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "SoFi Stadium"
+    },
+    {
+      "id": "760496",
+      "date": "2026-07-02T23:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Group K 2nd Place",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Group L 2nd Place",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "BMO Field"
+    },
+    {
+      "id": "760498",
+      "date": "2026-07-03T03:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Group B Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Third Place Group E/F/G/I/J",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "BC Place"
+    },
+    {
+      "id": "760499",
+      "date": "2026-07-03T18:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Group D 2nd Place",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Group G 2nd Place",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "AT&T Stadium"
+    },
+    {
+      "id": "760500",
+      "date": "2026-07-03T22:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Group J Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Group H 2nd Place",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "Hard Rock Stadium"
+    },
+    {
+      "id": "760501",
+      "date": "2026-07-04T01:30Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Group K Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Third Place Group D/E/I/J/L",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "GEHA Field at Arrowhead Stadium"
+    },
+    {
+      "id": "760502",
+      "date": "2026-07-04T17:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Round of 32 1 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Round of 32 3 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "NRG Stadium"
+    },
+    {
+      "id": "760503",
+      "date": "2026-07-04T21:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Round of 32 2 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Round of 32 5 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "Lincoln Financial Field"
+    },
+    {
+      "id": "760504",
+      "date": "2026-07-05T20:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Round of 32 4 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Round of 32 6 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "MetLife Stadium"
+    },
+    {
+      "id": "760505",
+      "date": "2026-07-06T00:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Round of 32 7 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Round of 32 8 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "760506",
+      "date": "2026-07-06T19:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Round of 32 11 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Round of 32 12 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "AT&T Stadium"
+    },
+    {
+      "id": "760507",
+      "date": "2026-07-07T00:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Round of 32 9 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Round of 32 10 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "Lumen Field"
+    },
+    {
+      "id": "760509",
+      "date": "2026-07-07T16:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Round of 32 14 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Round of 32 16 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "Mercedes-Benz Stadium"
+    },
+    {
+      "id": "760508",
+      "date": "2026-07-07T20:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Round of 32 13 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Round of 32 15 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "BC Place"
+    },
+    {
+      "id": "760510",
+      "date": "2026-07-09T20:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Round of 16 1 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Round of 16 2 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "Gillette Stadium"
+    },
+    {
+      "id": "760511",
+      "date": "2026-07-10T19:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Round of 16 5 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Round of 16 6 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "SoFi Stadium"
+    },
+    {
+      "id": "760512",
+      "date": "2026-07-11T21:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Round of 16 3 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Round of 16 4 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "Hard Rock Stadium"
+    },
+    {
+      "id": "760513",
+      "date": "2026-07-12T01:00Z",
+      "group": "",
+      "state": "pre",
+      "completed": false,
+      "statusText": "Scheduled",
+      "home": {
+        "name": "Round of 16 7 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "away": {
+        "name": "Round of 16 8 Winner",
+        "crest": null,
+        "score": "0"
+      },
+      "venue": "GEHA Field at Arrowhead Stadium"
+    }
+  ],
+  "scorers": [
+    {
+      "rank": 1,
+      "player": "Deniz Undav",
+      "team": "Germany",
+      "goals": 3,
+      "assists": 1
+    },
+    {
+      "rank": 2,
+      "player": "Jonathan David",
+      "team": "Canada",
+      "goals": 3,
+      "assists": 0
+    },
+    {
+      "rank": 3,
+      "player": "Lionel Messi",
+      "team": "Argentina",
+      "goals": 3,
+      "assists": 0
+    },
+    {
+      "rank": 4,
+      "player": "Cody Gakpo",
+      "team": "Netherlands",
+      "goals": 2,
+      "assists": 1
+    },
+    {
+      "rank": 5,
+      "player": "Crysencio Summerville",
+      "team": "Netherlands",
+      "goals": 2,
+      "assists": 1
+    },
+    {
+      "rank": 6,
+      "player": "Vinícius Júnior",
+      "team": "Brazil",
+      "goals": 2,
+      "assists": 1
+    },
+    {
+      "rank": 7,
+      "player": "Brian Brobbey",
+      "team": "Netherlands",
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "rank": 8,
+      "player": "Cyle Larin",
+      "team": "Canada",
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "rank": 9,
+      "player": "Elijah Just",
+      "team": "New Zealand",
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "rank": 10,
+      "player": "Erling Haaland",
+      "team": "Norway",
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "rank": 11,
+      "player": "Folarin Balogun",
+      "team": "United States",
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "rank": 12,
+      "player": "Ismael Saibari",
+      "team": "Morocco",
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "rank": 13,
+      "player": "Johan Manzambi",
+      "team": "Switzerland",
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "rank": 14,
+      "player": "Kylian Mbappé",
+      "team": "France",
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "rank": 15,
+      "player": "Matheus Cunha",
+      "team": "Brazil",
+      "goals": 2,
+      "assists": 0
+    }
+  ]
+}

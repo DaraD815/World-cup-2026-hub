@@ -1,0 +1,259 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* === The 48 — warm-white theme === */
+  /* Surfaces (warm white stack) */
+  --bg-primary: #f6f4ef;
+  --bg-secondary: #ece9e1;
+  --bg-card: #ffffff;
+  --bg-card-hover: #fbf9f4;
+  --border: #e3ddd1;
+  --nav-bg: rgba(255, 255, 255, 0.82);
+
+  /* Text (deep navy ink) */
+  --text-primary: #121a30;
+  --text-secondary: #54607a;
+  --text-muted: #8a93a8;
+  --text-display: #173a72;
+
+  /* Flag tricolor — expressive text layer (USA · Canada · Mexico) */
+  --flag-green: #0a7a45;
+  --flag-red: #c81e2c;
+  --flag-blue: #1f56a8;
+
+  /* Accents (tuned for light) */
+  --accent-gold: #e0991a;
+  --accent-gold-soft: #f5b731;
+  --accent-gold-dim: rgba(224, 153, 26, 0.14);
+  --accent-green: #16a34a;
+  --accent-red: #dc2626;
+  --on-accent: #11162a;
+
+  /* Confederation accents */
+  --conf-uefa: #2563eb;
+  --conf-conmebol: #16a34a;
+  --conf-concacaf: #d97706;
+  --conf-caf: #dc2626;
+  --conf-afc: #9333ea;
+  --conf-ofc: #0891b2;
+
+  /* Brand gradients & shadows */
+  --brand-grad: linear-gradient(120deg, #e0991a 0%, #f5b731 42%, #16a34a 118%);
+  --brand-grad-soft: linear-gradient(120deg, rgba(224, 153, 26, 0.16), rgba(22, 163, 74, 0.12));
+  --shadow-card: 0 10px 30px -16px rgba(18, 26, 48, 0.20);
+  --shadow-glow: 0 12px 34px -14px rgba(224, 153, 26, 0.34);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 0.2s;
+  --dur-mid: 0.4s;
+  --dur-slow: 0.6s;
+
+  /* Layout */
+  --nav-height: 64px;
+  --content-max: 1200px;
+  --gutter: 20px;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-numeric: 'Inter', system-ui, sans-serif;
+  --numeric-features: 'tnum' 1, 'lnum' 1;
+  --fs-hero: clamp(2.8rem, 7vw, 5rem);
+  --fs-h1: 2.25rem;
+  --fs-h2: 1.75rem;
+  --fs-section: 1.5rem;
+  --fs-h4: 1.25rem;
+  --fs-lg: 1.0625rem;
+  --fs-body: 0.9375rem;
+  --fs-sm: 0.85rem;
+  --fs-xs: 0.75rem;
+  --fs-2xs: 0.6875rem;
+  --tracking-display: -0.03em;
+  --tracking-caps: 0.08em;
+
+  /* Spacing scale (4px base) */
+  --space-1: 4px;  --space-2: 8px;  --space-3: 12px; --space-4: 16px;
+  --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-10: 40px;
+  --space-12: 48px; --space-16: 64px; --space-20: 80px;
+
+  /* Radii */
+  --radius-badge: 7px;
+  --radius-card: 14px;
+  --radius-card-lg: 16px;
+  --radius-pill: 20px;
+  --radius-full: 999px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Fixed ambient backdrop — subtle host-nation glows on warm white */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(60% 40% at 12% 0%, rgba(224, 153, 26, 0.12), transparent 60%),
+    radial-gradient(50% 40% at 90% 8%, rgba(37, 99, 235, 0.09), transparent 60%),
+    radial-gradient(55% 45% at 50% 100%, rgba(22, 163, 74, 0.08), transparent 65%);
+}
+
+main {
+  padding-top: var(--nav-height);
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+/* Utility */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-title::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.accent { color: var(--accent-gold); }
+
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.badge-gold {
+  background: var(--accent-gold-dim);
+  color: var(--accent-gold);
+  border: 1px solid rgba(245, 183, 49, 0.3);
+}
+
+.badge-green {
+  background: rgba(34, 197, 94, 0.1);
+  color: var(--accent-green);
+  border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+/* Loading / Error states */
+.state-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  gap: 16px;
+  color: var(--text-secondary);
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid var(--border);
+  border-top-color: var(--accent-gold);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes popIn {
+  0% { opacity: 0; transform: scale(0.92); }
+  60% { opacity: 1; transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+
+@keyframes shimmerSlide {
+  100% { transform: translateX(100%); }
+}
+
+.gradient-text {
+  background: var(--brand-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.placeholder-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+/* Grid layouts */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .section-title { font-size: 1.25rem; }
+}

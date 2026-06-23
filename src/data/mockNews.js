@@ -1,0 +1,51 @@
+// Shown when NewsAPI key is missing or rate-limited
+export const MOCK_ARTICLES = [
+  {
+    title: 'USA, Canada & Mexico Ready to Host the Biggest World Cup Ever',
+    description: 'With 48 teams and 16 stadiums spread across three nations, the 2026 FIFA World Cup is set to shatter records for attendance, viewership, and sheer scale.',
+    source: { name: 'FIFA.com' },
+    publishedAt: '2026-06-15T10:00:00Z',
+    url: '#',
+    urlToImage: null,
+  },
+  {
+    title: 'Argentina Look to Defend Their Crown in North America',
+    description: 'Lionel Scaloni\'s Argentina arrive as reigning champions, but face a brutal path through Group B to retain the trophy they won in Qatar 2022.',
+    source: { name: 'ESPN FC' },
+    publishedAt: '2026-06-14T08:30:00Z',
+    url: '#',
+    urlToImage: null,
+  },
+  {
+    title: 'England\'s Golden Generation: Can They Finally Deliver?',
+    description: 'With Bellingham, Saka, and a revamped defence, England enter 2026 as one of the tournament favourites. But can they handle the pressure?',
+    source: { name: 'The Guardian' },
+    publishedAt: '2026-06-13T14:20:00Z',
+    url: '#',
+    urlToImage: null,
+  },
+  {
+    title: 'Brazil Appoint New Manager Ahead of World Cup',
+    description: 'The CBF confirmed their new head coach with 60 days to go. Can the Seleção reclaim their status as tournament favourites?',
+    source: { name: 'Goal.com' },
+    publishedAt: '2026-06-12T09:00:00Z',
+    url: '#',
+    urlToImage: null,
+  },
+  {
+    title: 'SoFi Stadium to Host World Cup Final on July 19',
+    description: 'Los Angeles will host the showpiece final at SoFi Stadium, one of 11 US venues for the tournament spanning June–July 2026.',
+    source: { name: 'AP News' },
+    publishedAt: '2026-06-11T16:45:00Z',
+    url: '#',
+    urlToImage: null,
+  },
+  {
+    title: 'Morocco: Africa\'s Best Hope for a First World Cup Semi-Final',
+    description: 'After their stunning 2022 run, the Atlas Lions are back — and arguably stronger. Can they go one step further in North America?',
+    source: { name: 'BBC Sport' },
+    publishedAt: '2026-06-10T11:15:00Z',
+    url: '#',
+    urlToImage: null,
+  },
+]

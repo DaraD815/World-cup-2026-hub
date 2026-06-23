@@ -1,0 +1,410 @@
+.page {
+  padding: 48px 0 80px;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 28px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text-display);
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-top: 4px;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.viewToggle {
+  display: flex;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 4px;
+  gap: 4px;
+}
+
+/* Live standings table inside each group card */
+.standTable {
+  padding: 6px 0;
+}
+
+.standRow {
+  display: grid;
+  grid-template-columns: 22px 26px 1fr 24px 24px 24px 24px 30px;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  transition: background 0.15s;
+}
+
+.standRow:hover { background: rgba(18, 26, 48, 0.03); }
+
+.standQualify {
+  box-shadow: inset 3px 0 0 var(--accent-green);
+}
+
+.standPos {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.standCrest {
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.standCrest :global(img) { width: 100%; height: 100%; object-fit: contain; }
+
+.standName {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.standStat {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.standPts {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--accent-gold);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.viewBtn {
+  padding: 7px 18px;
+  border-radius: 7px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s;
+}
+
+.viewBtnActive {
+  background: var(--accent-gold-dim);
+  color: var(--accent-gold);
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.confBtns {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.confBtn {
+  padding: 5px 12px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s;
+}
+
+.confBtn:hover {
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+}
+
+.confBtnActive {
+  background: var(--accent-gold-dim);
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+}
+
+.search {
+  margin-left: auto;
+  padding: 7px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  font-family: inherit;
+  min-width: 180px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.search:focus { border-color: var(--accent-gold); }
+.search::placeholder { color: var(--text-muted); }
+
+.count {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+/* Groups view */
+.groupsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.groupCard {
+  position: relative;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.groupCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent-gold), transparent 80%);
+}
+
+.groupCard:hover {
+  border-color: rgba(245, 183, 49, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -16px rgba(0, 0, 0, 0.6);
+}
+
+.groupHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: rgba(245, 183, 49, 0.05);
+  border-bottom: 1px solid var(--border);
+}
+
+.groupLetter {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--accent-gold);
+}
+
+.groupCount {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.groupTeams {
+  padding: 8px 0;
+}
+
+.teamRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 16px;
+  transition: background 0.15s;
+}
+
+.teamRow:hover { background: rgba(18, 26, 48, 0.03); }
+
+.teamFlag { font-size: 1.3rem; line-height: 1; }
+
+.teamName {
+  flex: 1;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.teamConf {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.hostTag {
+  font-size: 0.65rem;
+  background: rgba(245, 183, 49, 0.15);
+  color: var(--accent-gold);
+  border: 1px solid rgba(245, 183, 49, 0.3);
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-weight: 600;
+}
+
+/* All teams / card view */
+.teamCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  transition: border-color 0.2s, transform 0.15s, box-shadow 0.2s;
+}
+
+.teamCard:hover {
+  border-color: rgba(245, 183, 49, 0.4);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px -16px rgba(245, 183, 49, 0.25);
+}
+
+.teamCardPhoto {
+  position: relative;
+  height: 160px;
+  background: var(--bg-secondary);
+  overflow: hidden;
+}
+
+.teamCardPhoto :global(img) {
+  transition: transform 0.4s ease;
+}
+
+.teamCard:hover .teamCardPhoto :global(img) {
+  transform: scale(1.06);
+}
+
+.teamCardCrest {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  font-size: 3.4rem;
+  background: linear-gradient(135deg, var(--bg-secondary), var(--bg-card));
+}
+
+.teamCardCrest :global(img) {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+}
+
+.teamCardPhotoOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(8, 13, 26, 0.9) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.teamCardFlagBadge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 1.5rem;
+  line-height: 1;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.5));
+}
+
+.badgeCrest {
+  display: inline-flex;
+  width: 26px;
+  height: 26px;
+}
+
+.badgeCrest :global(img) { width: 100%; height: 100%; object-fit: contain; }
+
+.bigFlag { font-size: 3.4rem; }
+
+.teamCardPts {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+}
+
+.teamCardStar {
+  position: absolute;
+  bottom: 8px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #ffd166;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.teamCardBody {
+  padding: 14px 16px 18px;
+}
+
+.teamCardName {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.teamCardMeta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.teamCardConf {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.teamCardGroup {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.teamCardHost {
+  margin-top: 8px;
+  font-size: 0.72rem;
+  color: var(--accent-gold);
+}
+
+@media (max-width: 640px) {
+  .search { min-width: 100%; }
+  .controls { flex-direction: column; align-items: flex-start; }
+  .groupsGrid { grid-template-columns: 1fr; }
+}

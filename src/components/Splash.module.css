@@ -1,0 +1,176 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  overflow: hidden;
+  transition: opacity 0.7s ease 0.4s;
+}
+
+.overlay.exiting { opacity: 0; pointer-events: none; }
+
+.bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(60% 50% at 50% 38%, rgba(224, 153, 26, 0.18) 0%, transparent 60%),
+    radial-gradient(50% 40% at 18% 90%, rgba(22, 163, 74, 0.14) 0%, transparent 60%),
+    radial-gradient(50% 40% at 85% 12%, rgba(31, 86, 168, 0.16) 0%, transparent 60%),
+    linear-gradient(160deg, #0a0e1a 0%, #0d1426 55%, #080b14 100%);
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: fadeUp 0.7s var(--ease-out) both;
+}
+
+.kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent-gold-soft);
+  margin-bottom: 30px;
+}
+
+.ballWrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+  margin-bottom: 30px;
+  animation: bob 4s ease-in-out infinite;
+}
+
+.glow {
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(224, 153, 26, 0.35) 0%, transparent 62%);
+  filter: blur(8px);
+  animation: glowPulse 3.2s ease-in-out infinite;
+}
+
+.ball {
+  position: relative;
+  width: 280px;
+  height: 280px;
+  border: none;
+  padding: 0;
+  background: none;
+  border-radius: 50%;
+  cursor: pointer;
+  filter: drop-shadow(0 40px 70px rgba(0, 0, 0, 0.75));
+  animation: idleSpin 16s linear infinite;
+  transition: filter 0.3s var(--ease-out);
+}
+
+.ball:hover {
+  filter: drop-shadow(0 40px 70px rgba(0, 0, 0, 0.8)) drop-shadow(0 0 26px rgba(224, 153, 26, 0.55));
+}
+
+/* Four quarter-segments that reassemble into the whole ball, then scatter on exit */
+.piece {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background-image: url(/trionda.jpg);
+  background-repeat: no-repeat;
+  background-size: 152%;
+  background-position: 58% 64%;
+  box-shadow: inset 0 0 2px 2px rgba(255, 255, 255, 0.1);
+  transition: transform 0.9s cubic-bezier(0.5, 0, 0.25, 1), opacity 0.9s ease;
+  will-change: transform, opacity;
+}
+
+/* quarter cuts with a hair of overlap so no seam shows at rest */
+.pTL { clip-path: polygon(51% 51%, 0 51%, 0 0, 51% 0); }
+.pTR { clip-path: polygon(49% 51%, 49% 0, 100% 0, 100% 51%); }
+.pBR { clip-path: polygon(49% 49%, 100% 49%, 100% 100%, 49% 100%); }
+.pBL { clip-path: polygon(51% 49%, 51% 100%, 0 100%, 0 49%); }
+
+.title {
+  font-size: 2.4rem;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  background: var(--brand-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 14px;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.65);
+  animation: ctaPulse 2.4s ease-in-out infinite;
+}
+
+.ctaDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-gold);
+}
+
+/* Exit: ball splits into 4 quarters that scatter outward, revealing the page */
+.exiting .ball { animation-play-state: paused; }
+.exiting .pTL { transform: translate(-145%, -152%) rotate(-130deg) scale(0.5); opacity: 0; }
+.exiting .pTR { transform: translate(148%, -150%) rotate(130deg) scale(0.5); opacity: 0; }
+.exiting .pBR { transform: translate(150%, 146%) rotate(120deg) scale(0.5); opacity: 0; }
+.exiting .pBL { transform: translate(-150%, 148%) rotate(-118deg) scale(0.5); opacity: 0; }
+
+.exiting .ballWrap { animation-play-state: paused; }
+.exiting .glow { animation: none; opacity: 0; transition: opacity 0.5s; }
+
+.exiting .kicker,
+.exiting .title,
+.exiting .cta {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+@keyframes idleSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes glowPulse {
+  0%, 100% { opacity: 0.7; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.08); }
+}
+
+@keyframes ctaPulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (max-width: 560px) {
+  .ball { width: 220px; height: 220px; }
+  .glow { width: 290px; height: 290px; }
+  .title { font-size: 2rem; }
+}

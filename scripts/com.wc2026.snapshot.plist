@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Ready-to-activate macOS schedule for the morning snapshot (set to 11:00 AM).
+  NOT installed yet — you chose "manual for now". To turn it on later:
+
+    cp "scripts/com.wc2026.snapshot.plist" ~/Library/LaunchAgents/
+    launchctl load ~/Library/LaunchAgents/com.wc2026.snapshot.plist
+
+  To turn it off:
+    launchctl unload ~/Library/LaunchAgents/com.wc2026.snapshot.plist
+
+  Change the time by editing Hour/Minute below. Runs only while the Mac is
+  awake; if asleep at 11:00, launchd runs it at the next wake.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.wc2026.snapshot</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/daradabiri/Claude - Agents (Law Study)/world-cup-2026-hub/scripts/run-snapshot.sh</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key><integer>11</integer>
+    <key>Minute</key><integer>0</integer>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>/Users/daradabiri/Library/Logs/wc2026-snapshot.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/daradabiri/Library/Logs/wc2026-snapshot.log</string>
+  <key>RunAtLoad</key>
+  <false/>
+</dict>
+</plist>

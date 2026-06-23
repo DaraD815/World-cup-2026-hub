@@ -1,0 +1,100 @@
+.scroller {
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin: 0 -20px;
+  padding: 4px 20px 16px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.track {
+  display: flex;
+  gap: 16px;
+  width: max-content;
+}
+
+.card {
+  scroll-snap-align: start;
+  width: 200px;
+  flex-shrink: 0;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(245, 183, 49, 0.5);
+  box-shadow: 0 12px 30px -12px rgba(245, 183, 49, 0.3);
+}
+
+.imgWrap {
+  position: relative;
+  height: 240px;
+  background: var(--bg-secondary);
+  overflow: hidden;
+}
+
+.imgWrap :global(img),
+.imgWrap > div {
+  transition: transform 0.4s ease;
+}
+
+.card:hover .imgWrap :global(img) {
+  transform: scale(1.06);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(8, 13, 26, 0.85) 0%, transparent 45%);
+  pointer-events: none;
+}
+
+.pos {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 1;
+  font-size: 0.62rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 3px 9px;
+  border-radius: 20px;
+  background: rgba(8, 13, 26, 0.7);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--accent-gold);
+}
+
+.body {
+  padding: 12px 14px 14px;
+}
+
+.name {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  margin-bottom: 3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.team {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.flag { font-size: 1rem; }
+
+.group {
+  color: var(--text-muted);
+  font-size: 0.72rem;
+}
